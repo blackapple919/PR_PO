@@ -1,0 +1,25 @@
+prpo-system
+ ├── config
+ │    └── db.php
+ ├── controllers
+ │    ├── auth.php
+ │    ├── request.php
+ │    ├── approval.php
+ │    ├── po.php
+ ├── models
+ │    ├── User.php
+ │    ├── Request.php
+ │    ├── Approval.php
+ │    ├── PO.php
+ ├── views
+ │    ├── login.php
+ │    ├── dashboard.php
+ │    ├── request_form.php
+ │    ├── request_list.php
+ │    ├── po_list.php
+ ├── mail
+ │    └── mailer.php
+ ├── pdf
+ │    └── generate_po.php
+ ├── index.php
+ └── routes.php
